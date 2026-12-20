@@ -46,7 +46,16 @@
           "locationWhenInUsePermission": "Sotto Soglia usa la tua posizione per trovare i supermercati vicini."
         }
       ],
-      "expo-notifications"
+      "expo-notifications",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "enableMinifyInReleaseBuilds": false,
+            "enableShrinkResourcesInReleaseBuilds": false
+          }
+        }
+      ]
     ],
     "extra": {
       "router": {

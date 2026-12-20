@@ -25,7 +25,7 @@ Versione 0.1, pensata per te e qualche amico, con costi a zero.
 Servizi esterni usati, tutti gratuiti:
 - **OpenStreetMap**: i supermercati vicini a te.
 - **Open Food Facts**: nome, marca e formato del prodotto a partire dal codice a barre.
-- **GitHub Actions**: fa girare il raccoglitore ogni mattina.
+- **GitHub**: pubblica `offers.json` a un indirizzo fisso, uguale per tutti.
 
 ## Cosa serve
 
@@ -62,15 +62,26 @@ In Expo Go funzionano scansione, ricerca dei negozi vicini, preferiti e notifich
 
 ## 3. Attivare la raccolta delle offerte
 
-1. Su GitHub apri il repository, poi **Actions**, e abilita i workflow se te lo chiede.
-2. Apri il workflow **Raccogli offerte** e premi **Run workflow** per farlo partire subito. Da lì in poi parte da solo ogni mattina verso le 6:17.
-3. Quando ha finito, `offers.json` contiene le offerte del Pim. L'indirizzo da copiare è:
+Il raccoglitore gira **sul Mac**, non su GitHub: il sito del Pim blocca le richieste dai server di GitHub (risponde con una pagina anti-robot), mentre da una connessione di casa funziona.
+
+1. Ogni mattina alle 7:00 il Mac lancia `collector/raccogli-sul-mac.sh`, che legge il volantino e carica `offers.json` su GitHub. Se a quell'ora il Mac dorme, parte al risveglio; se è spento, salta il giorno.
+2. Per installare l'avvio automatico (una volta sola):
+
+   ```bash
+   cp collector/com.sottosoglia.raccolta.plist ~/Library/LaunchAgents/
+   launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.sottosoglia.raccolta.plist
+   ```
+
+   Per farlo partire subito: `launchctl kickstart gui/$(id -u)/com.sottosoglia.raccolta`. Il registro è in `~/Library/Logs/sottosoglia-raccolta.log`.
+3. L'indirizzo delle offerte da copiare è:
 
    ```
-   https://raw.githubusercontent.com/TUO-UTENTE/sottosoglia/main/offers.json
+   https://raw.githubusercontent.com/AunoTheGit/sottosoglia/main/offers.json
    ```
 
 4. Nell'app, in **Impostazioni**, incolla quell'indirizzo e premi **Salva e prova**. Fai lo stesso sui telefoni dei tuoi amici.
+
+Il workflow **Raccogli offerte** su GitHub resta disponibile solo a mano (**Run workflow**), per quando il sito non bloccherà più i server.
 
 ### Aggiungere offerte a mano
 

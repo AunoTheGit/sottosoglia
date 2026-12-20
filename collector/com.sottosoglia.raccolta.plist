@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Avvio automatico della raccolta offerte sul Mac, ogni mattina alle 7:00.
+  Se a quell'ora il Mac dorme, parte appena si risveglia (se è spento, salta il giorno).
+  Installazione: copiare in ~/Library/LaunchAgents/ e caricare con
+    launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.sottosoglia.raccolta.plist
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.sottosoglia.raccolta</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/zsh</string>
+    <string>/Users/alec_edi/Desktop/CLAUDE/sottosoglia-app/collector/raccogli-sul-mac.sh</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key>
+    <integer>7</integer>
+    <key>Minute</key>
+    <integer>0</integer>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>/Users/alec_edi/Library/Logs/sottosoglia-raccolta.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/alec_edi/Library/Logs/sottosoglia-raccolta.log</string>
+</dict>
+</plist>

@@ -1,0 +1,16 @@
+{
+  "_istruzioni": "Aggiungi qui offerte viste nei volantini delle catene non ancora automatiche. chain = insegna come nell'app; stores = \"all\" oppure lista di indirizzi; date AAAA-MM-GG. Le offerte scadute vengono ignorate da sole.",
+  "offers": [
+    {
+      "id": "manual-esempio-1",
+      "chain": "Tigre",
+      "stores": ["Via Donatello 23A"],
+      "title": "DE CECCO PASTA DI SEMOLA 500 g",
+      "size": "500 g",
+      "price": 0.79,
+      "validFrom": "2026-09-25",
+      "validTo": "2026-10-07",
+      "conditions": "Esempio: offerta di ottobre, già scaduta"
+    }
+  ]
+}

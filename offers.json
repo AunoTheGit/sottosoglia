@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-20T18:10:54.143Z",
+ "updatedAt": "2026-12-20T18:12:46.972Z",
  "offers": [
   {
-   "id": "pim-e5783288f848",
+   "id": "pim-8b46c9d98f88",
    "chain": "Pim",
    "stores": "all",
-   "title": "E R D I 2 5 E S A B AT O 2 6 D I C E M B R E I S U P E R M E R C AT I S O N O C H I U S I ARMANDO PASTA DI SEMOLA FORMATI CLASSICI - 500 g",
+   "title": "ARMANDO PASTA DI SEMOLA FORMATI CLASSICI - 500 g",
    "size": "500 g",
    "price": 0.75,
    "validFrom": "2026-12-12",
@@ -3439,10 +3439,10 @@
    "source": "https://www.appsupermercatipim.it/media/com_myegojwt/contents/attachments/7556-202612071138-Vol12dicembre.pdf#page=9"
   },
   {
-   "id": "pim-cff32bdb6546",
+   "id": "pim-8d1134f0f31d",
    "chain": "Pim",
    "stores": "all",
-   "title": "10 LA GASTRONOMIA 10 S P E C I A L E “ TA K E A W AY ” RIVA MAIALINO D’ORO PROSCIUTTO PRAGA l’etto",
+   "title": "RIVA MAIALINO D’ORO PROSCIUTTO PRAGA l’etto",
    "price": 1.69,
    "validFrom": "2026-12-12",
    "validTo": "2026-12-24",
@@ -3731,10 +3731,10 @@
    "source": "https://www.appsupermercatipim.it/media/com_myegojwt/contents/attachments/7556-202612071138-Vol12dicembre.pdf#page=10"
   },
   {
-   "id": "pim-61c476e5c87b",
+   "id": "pim-f85d29bbf961",
    "chain": "Pim",
    "stores": "all",
-   "title": "P R E P A R AT I D A N O I LASAGNA AL SALMONE l’etto",
+   "title": "LASAGNA AL SALMONE l’etto",
    "price": 1.19,
    "validFrom": "2026-12-12",
    "validTo": "2026-12-24",
@@ -4905,10 +4905,10 @@
    "source": "https://www.appsupermercatipim.it/media/com_myegojwt/contents/attachments/7556-202612071138-Vol12dicembre.pdf#page=13"
   },
   {
-   "id": "pim-a69b3601e202",
+   "id": "pim-326b993ca2ae",
    "chain": "Pim",
    "stores": "all",
-   "title": "P R E P A R A T I P E R V O I LA PESCHERIA È POSSIBILE EFFETTUARE prenotazioni PER IL PERIODO NATALIZIO ORATE 400/600 ALLEVATE ESTERE al kg",
+   "title": "PESCHERIA È POSSIBILE EFFETTUARE prenotazioni PER IL PERIODO NATALIZIO ORATE 400/600 ALLEVATE ESTERE al kg",
    "price": 6.99,
    "validFrom": "2026-12-12",
    "validTo": "2026-12-24",
@@ -9693,10 +9693,10 @@
    "source": "https://www.appsupermercatipim.it/media/com_myegojwt/contents/attachments/7556-202612071138-Vol12dicembre.pdf#page=24"
   },
   {
-   "id": "agora-e5783288f848",
+   "id": "agora-8b46c9d98f88",
    "chain": "Agorà",
    "stores": "all",
-   "title": "E R D I 2 5 E S A B AT O 2 6 D I C E M B R E I S U P E R M E R C AT I S O N O C H I U S I ARMANDO PASTA DI SEMOLA FORMATI CLASSICI - 500 g",
+   "title": "ARMANDO PASTA DI SEMOLA FORMATI CLASSICI - 500 g",
    "size": "500 g",
    "price": 0.75,
    "validFrom": "2026-12-12",
@@ -9705,10 +9705,10 @@
    "source": "https://www.appsupermercatipim.it/media/com_myegojwt/contents/attachments/7556-202612071138-Vol12dicembre.pdf#page=1"
   },
   {
-   "id": "iperfamily-e5783288f848",
+   "id": "iperfamily-8b46c9d98f88",
    "chain": "Iperfamily",
    "stores": "all",
-   "title": "E R D I 2 5 E S A B AT O 2 6 D I C E M B R E I S U P E R M E R C AT I S O N O C H I U S I ARMANDO PASTA DI SEMOLA FORMATI CLASSICI - 500 g",
+   "title": "ARMANDO PASTA DI SEMOLA FORMATI CLASSICI - 500 g",
    "size": "500 g",
    "price": 0.75,
    "validFrom": "2026-12-12",
@@ -16567,20 +16567,20 @@
    "source": "https://www.appsupermercatipim.it/media/com_myegojwt/contents/attachments/7556-202612071138-Vol12dicembre.pdf#page=9"
   },
   {
-   "id": "agora-cff32bdb6546",
+   "id": "agora-8d1134f0f31d",
    "chain": "Agorà",
    "stores": "all",
-   "title": "10 LA GASTRONOMIA 10 S P E C I A L E “ TA K E A W AY ” RIVA MAIALINO D’ORO PROSCIUTTO PRAGA l’etto",
+   "title": "RIVA MAIALINO D’ORO PROSCIUTTO PRAGA l’etto",
    "price": 1.69,
    "validFrom": "2026-12-12",
    "validTo": "2026-12-24",
    "source": "https://www.appsupermercatipim.it/media/com_myegojwt/contents/attachments/7556-202612071138-Vol12dicembre.pdf#page=10"
   },
   {
-   "id": "iperfamily-cff32bdb6546",
+   "id": "iperfamily-8d1134f0f31d",
    "chain": "Iperfamily",
    "stores": "all",
-   "title": "10 LA GASTRONOMIA 10 S P E C I A L E “ TA K E A W AY ” RIVA MAIALINO D’ORO PROSCIUTTO PRAGA l’etto",
+   "title": "RIVA MAIALINO D’ORO PROSCIUTTO PRAGA l’etto",
    "price": 1.69,
    "validFrom": "2026-12-12",
    "validTo": "2026-12-24",
@@ -17151,20 +17151,20 @@
    "source": "https://www.appsupermercatipim.it/media/com_myegojwt/contents/attachments/7556-202612071138-Vol12dicembre.pdf#page=10"
   },
   {
-   "id": "agora-61c476e5c87b",
+   "id": "agora-f85d29bbf961",
    "chain": "Agorà",
    "stores": "all",
-   "title": "P R E P A R AT I D A N O I LASAGNA AL SALMONE l’etto",
+   "title": "LASAGNA AL SALMONE l’etto",
    "price": 1.19,
    "validFrom": "2026-12-12",
    "validTo": "2026-12-24",
    "source": "https://www.appsupermercatipim.it/media/com_myegojwt/contents/attachments/7556-202612071138-Vol12dicembre.pdf#page=10"
   },
   {
-   "id": "iperfamily-61c476e5c87b",
+   "id": "iperfamily-f85d29bbf961",
    "chain": "Iperfamily",
    "stores": "all",
-   "title": "P R E P A R AT I D A N O I LASAGNA AL SALMONE l’etto",
+   "title": "LASAGNA AL SALMONE l’etto",
    "price": 1.19,
    "validFrom": "2026-12-12",
    "validTo": "2026-12-24",
@@ -19499,20 +19499,20 @@
    "source": "https://www.appsupermercatipim.it/media/com_myegojwt/contents/attachments/7556-202612071138-Vol12dicembre.pdf#page=13"
   },
   {
-   "id": "agora-a69b3601e202",
+   "id": "agora-326b993ca2ae",
    "chain": "Agorà",
    "stores": "all",
-   "title": "P R E P A R A T I P E R V O I LA PESCHERIA È POSSIBILE EFFETTUARE prenotazioni PER IL PERIODO NATALIZIO ORATE 400/600 ALLEVATE ESTERE al kg",
+   "title": "PESCHERIA È POSSIBILE EFFETTUARE prenotazioni PER IL PERIODO NATALIZIO ORATE 400/600 ALLEVATE ESTERE al kg",
    "price": 6.99,
    "validFrom": "2026-12-12",
    "validTo": "2026-12-24",
    "source": "https://www.appsupermercatipim.it/media/com_myegojwt/contents/attachments/7556-202612071138-Vol12dicembre.pdf#page=13"
   },
   {
-   "id": "iperfamily-a69b3601e202",
+   "id": "iperfamily-326b993ca2ae",
    "chain": "Iperfamily",
    "stores": "all",
-   "title": "P R E P A R A T I P E R V O I LA PESCHERIA È POSSIBILE EFFETTUARE prenotazioni PER IL PERIODO NATALIZIO ORATE 400/600 ALLEVATE ESTERE al kg",
+   "title": "PESCHERIA È POSSIBILE EFFETTUARE prenotazioni PER IL PERIODO NATALIZIO ORATE 400/600 ALLEVATE ESTERE al kg",
    "price": 6.99,
    "validFrom": "2026-12-12",
    "validTo": "2026-12-24",

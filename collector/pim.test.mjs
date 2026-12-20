@@ -51,3 +51,21 @@ test('offerte complete con condizioni', () => {
   const mol = offers.find((o) => o.title.startsWith('MOLISANA'));
   assert.equal(mol.conditions, undefined);
 });
+
+// Volantino del 12–24 dicembre: scritte a lettere spaziate con pezzi di due lettere ("S A B AT O")
+// finivano nel titolo del prodotto successivo.
+test('scritte a lettere spaziate fuori dai titoli', () => {
+  const page =
+    'P R O M O Z I O N E   V A L I D A   D A   S A B A T O   1 2   D I C E M B R E   A   G I O V E D I   2 4   D I C E M B R E   2 0 2 6  V E N E R D I 2 5 E S A B AT O 2 6 D I C E M B R E I S U P E R M E R C AT I S O N O C H I U S I  MAX GIORNALIERO 12 PEZZI  ARMANDO PASTA DI SEMOLA  FORMATI CLASSICI - 500 g  € 0,75 1,50 €/kg  SCONTO  ' +
+    'P R E P A R AT I D A N O I  LASAGNA AL SALMONE  l’etto  € 2,49  SCONTO  S P E C I A L E “ TA K E A W AY ”  RIVA MAIALINO D’ORO PROSCIUTTO PRAGA  l’etto  € 1,99  ' +
+    'SAN BENEDETTO ACQUA 1,5 l / 2 l x 6  € 2,19';
+  assert.deepEqual(
+    parseItems(page).map((i) => i.title),
+    [
+      'ARMANDO PASTA DI SEMOLA FORMATI CLASSICI - 500 g',
+      'LASAGNA AL SALMONE l’etto',
+      'RIVA MAIALINO D’ORO PROSCIUTTO PRAGA l’etto',
+      'SAN BENEDETTO ACQUA 1,5 l / 2 l x 6',
+    ],
+  );
+});

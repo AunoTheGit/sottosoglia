@@ -37,6 +37,10 @@ const NOISE = [
   /\s+/g,
 ];
 
+// Scritte a lettere spaziate rimaste, titoli di pagina o di reparto (es. "S A B AT O 2 6 D I C E M B R E"): almeno 8 pezzi
+// di 1–2 caratteri di fila. I formati veri ("1,5 l / 2 l x 6": 6 pezzi) restano sotto.
+const SPACED_HEADING = /(?<=^|\s)(?:\S{1,2}\s+){7,}\S{1,2}(?=\s|$)/g;
+
 const PRICE = /€\s*(\d{1,3},\d{2})(?:\s+\d{1,3},\d{2}\s*€\s*\/\s*(?:kg|l|lt|pz|mt|m))?/gi;
 const SIZE = /(\d+\s*\+\s*\d+\s*x\s*\d+(?:,\d+)?\s*(?:g|ml|cl)|\d+\s*x\s*\d+(?:,\d+)?\s*(?:g|kg|ml|cl|l)\b|\d+(?:,\d+)?\s*(?:kg|g|ml|cl|l)\b|CONFEZIONE DA \d+ (?:PEZZI|ROTOLI|UOVA))/i;
 
@@ -50,7 +54,8 @@ export function parseItems(pageText) {
     const max = raw.match(/MAX(?:IMO)? GIORNALIERO\s*(\d+)\s*PEZZI/i)?.[1];
     let title = raw;
     for (const re of NOISE) title = title.replace(re, ' ');
-    title = title.trim();
+    // la scritta spaziata chiude l'intestazione di pagina o di reparto: il prodotto viene dopo
+    title = title.split(SPACED_HEADING).pop().replace(/\s+/g, ' ').trim();
     if (title.length > 140) title = title.slice(title.length - 140).replace(/^\S*\s/, '');
     if (title.length < 6 || !/[A-Z]{3}/.test(title)) continue;
     const price = parseFloat(m[1].replace(',', '.'));

@@ -65,9 +65,10 @@ In Expo Go funzionano scansione, ricerca dei negozi vicini, preferiti e notifich
 Il raccoglitore gira **sul Mac**, non su GitHub: il sito del Pim blocca le richieste dai server di GitHub (risponde con una pagina anti-robot), mentre da una connessione di casa funziona.
 
 1. Ogni mattina alle 7:00 il Mac lancia `collector/raccogli-sul-mac.sh`, che legge il volantino e carica `offers.json` su GitHub. Se a quell'ora il Mac dorme, parte al risveglio; se è spento, salta il giorno.
-2. Per installare l'avvio automatico (una volta sola):
+2. Per installare l'avvio automatico (una volta sola). macOS non lascia leggere la Scrivania agli script avviati in automatico, quindi la raccolta usa una sua copia del repository, che si aggiorna da GitHub prima di ogni giro:
 
    ```bash
+   git clone https://github.com/AunoTheGit/sottosoglia.git ~/Library/Application\ Support/sottosoglia-raccolta
    cp collector/com.sottosoglia.raccolta.plist ~/Library/LaunchAgents/
    launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.sottosoglia.raccolta.plist
    ```

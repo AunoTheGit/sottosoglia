@@ -69,6 +69,11 @@ async function get(url) {
 export async function findFlyerPdfs() {
   const html = await (await get(`${BASE}/promozioni`)).text();
   const pages = [...new Set([...html.matchAll(/href="([^"]*\/promozioni\/volantini\/[^"#?]+)"/g)].map((m) => new URL(m[1], BASE).href))];
+  if (pages.length === 0) {
+    // pagina diversa dal solito (es. blocco anti-bot): meglio un errore chiaro che "0 offerte"
+    const title = html.match(/<title[^>]*>([^<]*)/i)?.[1]?.trim() ?? '';
+    throw new Error(`nessun volantino nella pagina promozioni (${html.length} caratteri, titolo "${title}")`);
+  }
   const pdfs = [];
   for (const page of pages) {
     if (/catalogo|premi/i.test(page)) continue;
